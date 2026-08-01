@@ -1,0 +1,6 @@
+{
+  "repos": [
+    { "path": ".", "project": "code-garden" }
+  ],
+  "projects": {}
+}

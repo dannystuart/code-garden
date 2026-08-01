@@ -1,0 +1,5 @@
+node_modules/
+
+# Hook staging area. Folded into garden.json by `garden tick`, never committed:
+# it is machine-local, high-churn, and would conflict on every pull.
+.garden/

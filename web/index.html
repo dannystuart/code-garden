@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Code Garden</title>
+    <style>
+      :root {
+        --bg: #14161b;
+        --panel: #1b1e25;
+        --line: #2a2f39;
+        --text: #e6e9ef;
+        --muted: #8b93a3;
+        --accent: #9be59b;
+        --warn: #e5c07b;
+        --bad: #d98b7a;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 320px;
+        min-height: 100vh;
+      }
+      @media (max-width: 900px) { body { grid-template-columns: 1fr; } }
+
+      main { padding: 20px; min-width: 0; }
+      header { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; }
+      h1 { font-size: 16px; margin: 0; letter-spacing: 0.02em; }
+      .date { color: var(--muted); }
+      .weather { color: #8fb8ff; }
+
+      .stage {
+        background: #0f1115;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 10px;
+        overflow-x: auto;
+      }
+      canvas { display: block; image-rendering: pixelated; max-width: 100%; height: auto; }
+
+      .controls { display: flex; align-items: center; gap: 12px; margin-top: 14px; flex-wrap: wrap; }
+      input[type='range'] { flex: 1; min-width: 200px; accent-color: var(--accent); }
+      button {
+        background: var(--panel); color: var(--text); border: 1px solid var(--line);
+        border-radius: 6px; padding: 6px 12px; cursor: pointer; font: inherit;
+      }
+      button:hover { border-color: var(--accent); }
+
+      aside { border-left: 1px solid var(--line); padding: 20px; background: var(--panel); }
+      h2 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin: 22px 0 8px; }
+      h2:first-child { margin-top: 0; }
+
+      .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      .stat { background: #171a20; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+      .stat b { display: block; font-size: 18px; font-weight: 600; }
+      .stat span { color: var(--muted); font-size: 11px; }
+      .stat.warn b { color: var(--warn); }
+      .stat.good b { color: var(--accent); }
+
+      .proj { padding: 8px 0; border-bottom: 1px solid var(--line); }
+      .proj-name { display: flex; justify-content: space-between; gap: 8px; }
+      .bar { height: 4px; background: #262b34; border-radius: 2px; margin-top: 6px; overflow: hidden; }
+      .bar i { display: block; height: 100%; background: #6aa9f0; }
+      .bar.dry i { background: var(--warn); }
+      .bar.dead i { background: #4a505c; }
+      .meta { color: var(--muted); font-size: 11px; margin-top: 4px; }
+      .tag { font-size: 10px; padding: 1px 6px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+      .tag.good { color: var(--accent); border-color: #33502f; }
+      .tag.warn { color: var(--warn); border-color: #4d422a; }
+
+      .journal { font-size: 12px; max-height: 240px; overflow-y: auto; }
+      .journal div { padding: 3px 0; color: var(--muted); }
+      .journal .harvest, .journal .ripe { color: var(--accent); }
+      .journal .weed, .journal .blocked { color: var(--bad); }
+      .journal .mature { color: var(--warn); }
+      .journal em { color: #5f6673; font-style: normal; margin-right: 6px; }
+
+      .diagnosis { border: 1px solid var(--line); border-left: 3px solid var(--warn); padding: 10px 12px; border-radius: 6px; background: #191c22; font-size: 12px; }
+      .diagnosis.ok { border-left-color: var(--accent); }
+      .err { padding: 30px; color: var(--bad); }
+      #inspect { min-height: 34px; color: var(--muted); font-size: 12px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>code garden</h1>
+        <span class="date" id="date"></span>
+        <span class="weather" id="weather"></span>
+      </header>
+      <div class="stage"><canvas id="farm"></canvas></div>
+      <div class="controls">
+        <button id="play">▶ timelapse</button>
+        <input type="range" id="scrub" min="0" max="0" value="0" />
+        <button id="today">today</button>
+      </div>
+      <div id="inspect"></div>
+    </main>
+
+    <aside>
+      <h2>Today</h2>
+      <div class="stats" id="stats"></div>
+      <h2>Diagnosis</h2>
+      <div id="diagnosis"></div>
+      <h2>Plots</h2>
+      <div id="projects"></div>
+      <h2>Journal</h2>
+      <div class="journal" id="journal"></div>
+    </aside>
+
+    <script type="module">
+      import { replay } from '../src/sim/replay.js';
+      import { drawWorld, loadSheet, pickAt } from '../src/render/canvas.js';
+      import { dayToDate, cropStage, treeStage } from '../src/sim/state.js';
+
+      const SHEET = '../assets/kenney-tiny-farm/tilemap/tilemap_packed.png';
+      const canvas = document.getElementById('farm');
+      const ctx = canvas.getContext('2d');
+
+      const el = (id) => document.getElementById(id);
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+      let events = [];
+      let sheet;
+      let firstDay = 0;
+      let lastDay = 0;
+      let scene = null;
+      let scale = 3;
+      let playing = null;
+
+      function worldOn(day) {
+        return replay(events, `${dayToDate(day)}T23:59:59.000Z`);
+      }
+
+      function render(day) {
+        const world = worldOn(day);
+        scene = drawWorld(ctx, world, sheet, { scale });
+        el('date').textContent = dayToDate(day);
+        el('weather').textContent = world.weather.today === 'rain' ? '~ raining ~' : '';
+        paintPanel(world);
+      }
+
+      function paintPanel(world) {
+        const l = scene.legend;
+        el('stats').innerHTML = [
+          stat(l.seeds, 'seeds', l.seeds ? 'good' : ''),
+          stat(l.ripe, 'ripe to harvest', l.ripe ? 'good' : ''),
+          stat(l.stuck, 'stuck at mature', l.stuck ? 'warn' : ''),
+          stat(l.weeds, 'weeds', l.weeds ? 'warn' : ''),
+        ].join('');
+
+        const fading = Object.values(world.projects).filter((p) => !p.finished && p.moisture === 0);
+        let text;
+        let ok = false;
+        if (l.stuck > 0) {
+          text = `<b>${l.stuck} crop${l.stuck === 1 ? '' : 's'} fully grown and unshipped.</b> Plenty of committing, nothing merged. Ripening needs a ship.`;
+        } else if (fading.length) {
+          text = `<b>${fading.length} plot${fading.length === 1 ? '' : 's'} fading:</b> ${esc(fading.map((p) => p.name).join(', '))}. No signal in a while.`;
+        } else if (l.ripe) {
+          text = `<b>${l.ripe} ready to harvest.</b> That's today's tending action.`;
+          ok = true;
+        } else {
+          text = 'Everything watered, nothing stuck. Go and build something.';
+          ok = true;
+        }
+        el('diagnosis').innerHTML = `<div class="diagnosis ${ok ? 'ok' : ''}">${text}</div>`;
+
+        el('projects').innerHTML =
+          Object.values(world.projects)
+            .map((p) => {
+              const cls = p.finished ? '' : p.moisture === 0 ? 'dead' : p.moisture < 25 ? 'dry' : '';
+              const tag = p.finished
+                ? '<span class="tag good">monument</span>'
+                : p.moisture === 0
+                  ? '<span class="tag warn">fading</span>'
+                  : '';
+              const crops = Object.values(world.crops).filter((c) => c.project === p.name && !c.spent);
+              const ripe = crops.filter((c) => c.ripe).length;
+              const stuck = crops.filter((c) => !c.ripe && cropStage(c) === 3).length;
+              return `<div class="proj">
+                <div class="proj-name"><span>${esc(p.name)}</span>${tag}</div>
+                <div class="bar ${cls}"><i style="width:${p.finished ? 100 : p.moisture}%"></i></div>
+                <div class="meta">tree ${treeStage(p) + 1}/4 · ${p.commits} commits · ${p.ships} shipped${
+                  ripe ? ` · <span style="color:var(--accent)">${ripe} ripe</span>` : ''
+                }${stuck ? ` · <span style="color:var(--warn)">${stuck} stuck</span>` : ''}</div>
+              </div>`;
+            })
+            .join('') || '<div class="meta">No projects yet. Make a commit.</div>';
+
+        el('journal').innerHTML = world.journal
+          .slice(-40)
+          .reverse()
+          .map((j) => `<div class="${j.kind}"><em>${j.date.slice(5)}</em>${esc(j.text)}</div>`)
+          .join('');
+      }
+
+      const stat = (v, label, cls = '') =>
+        `<div class="stat ${cls}"><b>${v}</b><span>${label}</span></div>`;
+
+      canvas.addEventListener('mousemove', (e) => {
+        if (!scene) return;
+        const r = canvas.getBoundingClientRect();
+        const hit = pickAt(
+          scene,
+          (e.clientX - r.left) * (canvas.width / r.width),
+          (e.clientY - r.top) * (canvas.height / r.height),
+          scale
+        );
+        el('inspect').textContent = !hit
+          ? ''
+          : hit.kind === 'crop'
+            ? `${hit.project}/${hit.branch} — ${hit.species}, ${hit.ripe ? 'RIPE' : `stage ${hit.stage}/3`}`
+            : hit.kind === 'tree'
+              ? `${hit.project} — project tree${hit.monument ? ' (monument)' : ''}`
+              : hit.kind === 'weed'
+                ? `weed on ${hit.project} (${hit.reason}) — clear it with a fix/chore/test commit`
+                : hit.kind || '';
+      });
+
+      el('scrub').addEventListener('input', (e) => render(Number(e.target.value)));
+      el('today').addEventListener('click', () => {
+        stop();
+        el('scrub').value = String(lastDay);
+        render(lastDay);
+      });
+
+      function stop() {
+        if (playing) clearInterval(playing);
+        playing = null;
+        el('play').textContent = '▶ timelapse';
+      }
+
+      el('play').addEventListener('click', () => {
+        if (playing) return stop();
+        let d = firstDay;
+        el('play').textContent = '■ stop';
+        playing = setInterval(() => {
+          if (d > lastDay) return stop();
+          el('scrub').value = String(d);
+          render(d);
+          d++;
+        }, 90);
+      });
+
+      try {
+        const [log, img] = await Promise.all([
+          fetch('../garden.json').then((r) => {
+            if (!r.ok) throw new Error(`garden.json: ${r.status}`);
+            return r.json();
+          }),
+          loadSheet(SHEET),
+        ]);
+        sheet = img;
+        events = log.events || [];
+        if (!events.length) throw new Error('garden.json has no events — run `npm run tick`');
+
+        firstDay = Math.floor(Date.parse(events[0].t) / 86400000);
+        lastDay = Math.max(firstDay, Math.floor(Date.now() / 86400000));
+        el('scrub').min = String(firstDay);
+        el('scrub').max = String(lastDay);
+        el('scrub').value = String(lastDay);
+        render(lastDay);
+      } catch (err) {
+        document.body.innerHTML = `<div class="err">${esc(err.message)}</div>`;
+      }
+    </script>
+  </body>
+</html>

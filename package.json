@@ -1,0 +1,23 @@
+{
+  "name": "code-garden",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A farm that grows from the work you actually ship.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "garden": "./bin/garden.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "garden": "node bin/garden.mjs",
+    "tick": "node bin/garden.mjs tick",
+    "status": "node bin/garden.mjs status",
+    "farm": "node bin/garden.mjs render",
+    "serve": "node bin/garden.mjs serve"
+  },
+  "dependencies": {}
+}

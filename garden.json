@@ -1,0 +1,3742 @@
+{
+  "version": 1,
+  "seed": "demo-v3",
+  "events": [
+    {
+      "t": "2026-04-23T00:00:00.000Z",
+      "kind": "garden.init",
+      "seed": "demo-v3"
+    },
+    {
+      "t": "2026-04-23T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-04-23T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "notch"
+    },
+    {
+      "t": "2026-04-23T09:52:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "onboarding-0",
+      "subject": "chore: extract helper onboarding-0",
+      "insertions": 356,
+      "deletions": 3,
+      "agent": false
+    },
+    {
+      "t": "2026-04-23T09:56:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "filters-0",
+      "subject": "chore: extract helper filters-0",
+      "insertions": 353,
+      "deletions": 82,
+      "agent": true
+    },
+    {
+      "t": "2026-04-23T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 9
+    },
+    {
+      "t": "2026-04-23T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "edit",
+      "n": 11
+    },
+    {
+      "t": "2026-04-23T11:14:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "filters-0",
+      "subject": "feat: cover filters-0",
+      "insertions": 150,
+      "deletions": 90,
+      "agent": false
+    },
+    {
+      "t": "2026-04-23T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": false
+    },
+    {
+      "t": "2026-04-23T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-04-24T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "notch"
+    },
+    {
+      "t": "2026-04-24T09:19:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "filters-0",
+      "subject": "feat: cover filters-0",
+      "insertions": 67,
+      "deletions": 112,
+      "agent": false
+    },
+    {
+      "t": "2026-04-24T09:31:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "onboarding-0",
+      "subject": "test: handle edge case onboarding-0",
+      "insertions": 61,
+      "deletions": 58,
+      "agent": true
+    },
+    {
+      "t": "2026-04-24T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "edit",
+      "n": 23
+    },
+    {
+      "t": "2026-04-24T11:25:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "onboarding-0",
+      "subject": "chore: wire up onboarding-0",
+      "insertions": 264,
+      "deletions": 52,
+      "agent": false
+    },
+    {
+      "t": "2026-04-24T11:55:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "filters-0",
+      "subject": "fix: extract helper filters-0",
+      "insertions": 201,
+      "deletions": 11,
+      "agent": true
+    },
+    {
+      "t": "2026-04-24T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "test",
+      "ok": false
+    },
+    {
+      "t": "2026-04-24T13:00:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "filters-0",
+      "subject": "refactor: tidy filters-0",
+      "insertions": 397,
+      "deletions": 39,
+      "agent": false
+    },
+    {
+      "t": "2026-04-24T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-1",
+      "subject": "feat: draft issue-1",
+      "insertions": 411,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-04-25T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-04-25T09:31:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "onboarding-0",
+      "subject": "refactor: extract helper onboarding-0",
+      "insertions": 394,
+      "deletions": 7,
+      "agent": true
+    },
+    {
+      "t": "2026-04-25T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 23
+    },
+    {
+      "t": "2026-04-25T11:28:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "onboarding-0",
+      "subject": "test: cover onboarding-0",
+      "insertions": 124,
+      "deletions": 47,
+      "agent": true
+    },
+    {
+      "t": "2026-04-25T16:00:00.000Z",
+      "kind": "ship",
+      "project": "notch",
+      "branch": "filters-0",
+      "via": "merge"
+    },
+    {
+      "t": "2026-04-25T17:00:00.000Z",
+      "kind": "ci",
+      "project": "notch",
+      "ok": true
+    },
+    {
+      "t": "2026-04-25T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-1",
+      "subject": "feat: draft issue-1",
+      "insertions": 536,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-04-25T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "notch",
+      "cropId": "notch#filters-0@20566"
+    },
+    {
+      "t": "2026-04-26T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "onboarding-0",
+      "via": "merge"
+    },
+    {
+      "t": "2026-04-26T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-04-26T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-1",
+      "via": "publish"
+    },
+    {
+      "t": "2026-04-28T09:36:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "digest-5",
+      "subject": "fix: extract helper digest-5",
+      "insertions": 70,
+      "deletions": 63,
+      "agent": false
+    },
+    {
+      "t": "2026-04-28T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#onboarding-0@20566"
+    },
+    {
+      "t": "2026-04-29T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-04-29T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "notch"
+    },
+    {
+      "t": "2026-04-29T09:25:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "digest-5",
+      "subject": "chore: handle edge case digest-5",
+      "insertions": 150,
+      "deletions": 54,
+      "agent": false
+    },
+    {
+      "t": "2026-04-29T09:56:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-6",
+      "subject": "refactor: cover uploads-6",
+      "insertions": 413,
+      "deletions": 100,
+      "agent": true
+    },
+    {
+      "t": "2026-04-29T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 24
+    },
+    {
+      "t": "2026-04-29T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "edit",
+      "n": 28
+    },
+    {
+      "t": "2026-04-29T11:40:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "digest-5",
+      "subject": "feat: extract helper digest-5",
+      "insertions": 236,
+      "deletions": 99,
+      "agent": true
+    },
+    {
+      "t": "2026-04-30T09:11:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-6",
+      "subject": "chore: handle edge case uploads-6",
+      "insertions": 58,
+      "deletions": 11,
+      "agent": true
+    },
+    {
+      "t": "2026-04-30T11:15:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-6",
+      "subject": "feat: extract helper uploads-6",
+      "insertions": 121,
+      "deletions": 74,
+      "agent": false
+    },
+    {
+      "t": "2026-04-30T13:31:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-6",
+      "subject": "feat: tidy uploads-6",
+      "insertions": 48,
+      "deletions": 83,
+      "agent": true
+    },
+    {
+      "t": "2026-04-30T16:00:00.000Z",
+      "kind": "ship",
+      "project": "notch",
+      "branch": "digest-5",
+      "via": "merge"
+    },
+    {
+      "t": "2026-04-30T17:00:00.000Z",
+      "kind": "ci",
+      "project": "notch",
+      "ok": true
+    },
+    {
+      "t": "2026-04-30T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "notch",
+      "cropId": "notch#digest-5@20571"
+    },
+    {
+      "t": "2026-05-01T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "uploads-6",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-01T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-05-01T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-2",
+      "subject": "feat: draft issue-2",
+      "insertions": 334,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-05-01T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#uploads-6@20572"
+    },
+    {
+      "t": "2026-05-02T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-2",
+      "subject": "feat: draft issue-2",
+      "insertions": 638,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-05-03T09:35:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "uploads-10",
+      "subject": "feat: cover uploads-10",
+      "insertions": 400,
+      "deletions": 119,
+      "agent": false
+    },
+    {
+      "t": "2026-05-03T11:33:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "uploads-10",
+      "subject": "feat: handle edge case uploads-10",
+      "insertions": 384,
+      "deletions": 116,
+      "agent": false
+    },
+    {
+      "t": "2026-05-03T13:52:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "uploads-10",
+      "subject": "refactor: handle edge case uploads-10",
+      "insertions": 336,
+      "deletions": 66,
+      "agent": true
+    },
+    {
+      "t": "2026-05-03T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-2",
+      "via": "publish"
+    },
+    {
+      "t": "2026-05-04T09:49:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "uploads-10",
+      "subject": "feat: tidy uploads-10",
+      "insertions": 32,
+      "deletions": 101,
+      "agent": false
+    },
+    {
+      "t": "2026-05-04T11:22:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "uploads-10",
+      "subject": "chore: wire up uploads-10",
+      "insertions": 59,
+      "deletions": 64,
+      "agent": true
+    },
+    {
+      "t": "2026-05-04T13:31:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "uploads-10",
+      "subject": "feat: wire up uploads-10",
+      "insertions": 108,
+      "deletions": 73,
+      "agent": true
+    },
+    {
+      "t": "2026-05-05T09:26:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "auth-12",
+      "subject": "feat: handle edge case auth-12",
+      "insertions": 79,
+      "deletions": 28,
+      "agent": false
+    },
+    {
+      "t": "2026-05-05T16:00:00.000Z",
+      "kind": "ship",
+      "project": "notch",
+      "branch": "uploads-10",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-05T17:00:00.000Z",
+      "kind": "ci",
+      "project": "notch",
+      "ok": true
+    },
+    {
+      "t": "2026-05-05T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "notch",
+      "cropId": "notch#uploads-10@20576"
+    },
+    {
+      "t": "2026-05-06T09:47:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "auth-12",
+      "subject": "fix: extract helper auth-12",
+      "insertions": 328,
+      "deletions": 61,
+      "agent": false
+    },
+    {
+      "t": "2026-05-07T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-05-07T09:20:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "auth-12",
+      "subject": "feat: wire up auth-12",
+      "insertions": 301,
+      "deletions": 60,
+      "agent": false
+    },
+    {
+      "t": "2026-05-07T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 7
+    },
+    {
+      "t": "2026-05-07T11:45:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "auth-12",
+      "subject": "test: extract helper auth-12",
+      "insertions": 299,
+      "deletions": 57,
+      "agent": true
+    },
+    {
+      "t": "2026-05-07T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-05-08T09:01:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "dark-mode-15",
+      "subject": "feat: cover dark-mode-15",
+      "insertions": 78,
+      "deletions": 41,
+      "agent": true
+    },
+    {
+      "t": "2026-05-08T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "auth-12",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-08T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-05-08T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-3",
+      "subject": "feat: draft issue-3",
+      "insertions": 331,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-05-08T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#auth-12@20578"
+    },
+    {
+      "t": "2026-05-09T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "notch"
+    },
+    {
+      "t": "2026-05-09T09:29:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "dark-mode-15",
+      "subject": "feat: extract helper dark-mode-15",
+      "insertions": 43,
+      "deletions": 76,
+      "agent": false
+    },
+    {
+      "t": "2026-05-09T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "edit",
+      "n": 21
+    },
+    {
+      "t": "2026-05-09T11:02:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "dark-mode-15",
+      "subject": "test: tidy dark-mode-15",
+      "insertions": 253,
+      "deletions": 16,
+      "agent": false
+    },
+    {
+      "t": "2026-05-09T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-3",
+      "subject": "feat: draft issue-3",
+      "insertions": 610,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-05-10T16:00:00.000Z",
+      "kind": "ship",
+      "project": "notch",
+      "branch": "dark-mode-15",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-10T17:00:00.000Z",
+      "kind": "ci",
+      "project": "notch",
+      "ok": true
+    },
+    {
+      "t": "2026-05-10T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-3",
+      "via": "publish"
+    },
+    {
+      "t": "2026-05-10T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "notch",
+      "cropId": "notch#dark-mode-15@20581"
+    },
+    {
+      "t": "2026-05-11T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-05-11T09:45:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-18",
+      "subject": "test: wire up uploads-18",
+      "insertions": 229,
+      "deletions": 107,
+      "agent": true
+    },
+    {
+      "t": "2026-05-11T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 28
+    },
+    {
+      "t": "2026-05-12T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-05-12T09:28:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-18",
+      "subject": "chore: cover uploads-18",
+      "insertions": 86,
+      "deletions": 119,
+      "agent": true
+    },
+    {
+      "t": "2026-05-12T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 23
+    },
+    {
+      "t": "2026-05-12T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-05-13T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "notch"
+    },
+    {
+      "t": "2026-05-13T09:57:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "api-keys-20",
+      "subject": "feat: tidy api-keys-20",
+      "insertions": 288,
+      "deletions": 16,
+      "agent": false
+    },
+    {
+      "t": "2026-05-13T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "edit",
+      "n": 8
+    },
+    {
+      "t": "2026-05-13T11:48:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "api-keys-20",
+      "subject": "test: handle edge case api-keys-20",
+      "insertions": 255,
+      "deletions": 74,
+      "agent": true
+    },
+    {
+      "t": "2026-05-13T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "test",
+      "ok": false
+    },
+    {
+      "t": "2026-05-13T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "uploads-18",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-13T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-05-13T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#uploads-18@20584"
+    },
+    {
+      "t": "2026-05-14T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "notch"
+    },
+    {
+      "t": "2026-05-14T09:27:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "api-keys-20",
+      "subject": "feat: wire up api-keys-20",
+      "insertions": 145,
+      "deletions": 42,
+      "agent": true
+    },
+    {
+      "t": "2026-05-14T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "edit",
+      "n": 10
+    },
+    {
+      "t": "2026-05-14T11:50:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "api-keys-20",
+      "subject": "test: extract helper api-keys-20",
+      "insertions": 101,
+      "deletions": 45,
+      "agent": true
+    },
+    {
+      "t": "2026-05-14T21:00:00.000Z",
+      "kind": "shop.buy",
+      "item": "region"
+    },
+    {
+      "t": "2026-05-15T16:00:00.000Z",
+      "kind": "ship",
+      "project": "notch",
+      "branch": "api-keys-20",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-15T17:00:00.000Z",
+      "kind": "ci",
+      "project": "notch",
+      "ok": true
+    },
+    {
+      "t": "2026-05-15T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-4",
+      "subject": "feat: draft issue-4",
+      "insertions": 577,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-05-15T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "notch",
+      "cropId": "notch#api-keys-20@20586"
+    },
+    {
+      "t": "2026-05-16T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-4",
+      "subject": "feat: draft issue-4",
+      "insertions": 308,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-05-17T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-05-17T09:43:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "onboarding-24",
+      "subject": "refactor: handle edge case onboarding-24",
+      "insertions": 358,
+      "deletions": 32,
+      "agent": true
+    },
+    {
+      "t": "2026-05-17T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 28
+    },
+    {
+      "t": "2026-05-17T11:08:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "onboarding-24",
+      "subject": "chore: handle edge case onboarding-24",
+      "insertions": 371,
+      "deletions": 114,
+      "agent": true
+    },
+    {
+      "t": "2026-05-17T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-05-17T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-4",
+      "via": "publish"
+    },
+    {
+      "t": "2026-05-17T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-4@20588"
+    },
+    {
+      "t": "2026-05-18T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "notch"
+    },
+    {
+      "t": "2026-05-18T09:00:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "search-25",
+      "subject": "feat: wire up search-25",
+      "insertions": 250,
+      "deletions": 102,
+      "agent": false
+    },
+    {
+      "t": "2026-05-18T09:47:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "onboarding-24",
+      "subject": "fix: wire up onboarding-24",
+      "insertions": 191,
+      "deletions": 116,
+      "agent": false
+    },
+    {
+      "t": "2026-05-18T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "edit",
+      "n": 17
+    },
+    {
+      "t": "2026-05-18T11:12:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "onboarding-24",
+      "subject": "refactor: tidy onboarding-24",
+      "insertions": 111,
+      "deletions": 107,
+      "agent": true
+    },
+    {
+      "t": "2026-05-19T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "notch"
+    },
+    {
+      "t": "2026-05-19T09:35:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "search-25",
+      "subject": "fix: cover search-25",
+      "insertions": 292,
+      "deletions": 12,
+      "agent": true
+    },
+    {
+      "t": "2026-05-19T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "edit",
+      "n": 6
+    },
+    {
+      "t": "2026-05-19T11:46:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "search-25",
+      "subject": "refactor: handle edge case search-25",
+      "insertions": 119,
+      "deletions": 26,
+      "agent": false
+    },
+    {
+      "t": "2026-05-19T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "onboarding-24",
+      "via": "tag",
+      "ref": "v0.5.0"
+    },
+    {
+      "t": "2026-05-19T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-05-19T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#onboarding-24@20590"
+    },
+    {
+      "t": "2026-05-20T16:00:00.000Z",
+      "kind": "ship",
+      "project": "notch",
+      "branch": "search-25",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-20T17:00:00.000Z",
+      "kind": "ci",
+      "project": "notch",
+      "ok": true
+    },
+    {
+      "t": "2026-05-20T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "notch",
+      "cropId": "notch#search-25@20591"
+    },
+    {
+      "t": "2026-05-21T09:16:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "api-keys-28",
+      "subject": "refactor: wire up api-keys-28",
+      "insertions": 211,
+      "deletions": 71,
+      "agent": true
+    },
+    {
+      "t": "2026-05-21T11:07:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "api-keys-28",
+      "subject": "chore: extract helper api-keys-28",
+      "insertions": 168,
+      "deletions": 113,
+      "agent": false
+    },
+    {
+      "t": "2026-05-22T09:22:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "api-keys-28",
+      "subject": "chore: extract helper api-keys-28",
+      "insertions": 382,
+      "deletions": 41,
+      "agent": true
+    },
+    {
+      "t": "2026-05-22T11:04:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "api-keys-28",
+      "subject": "feat: extract helper api-keys-28",
+      "insertions": 27,
+      "deletions": 60,
+      "agent": true
+    },
+    {
+      "t": "2026-05-22T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-5",
+      "subject": "feat: draft issue-5",
+      "insertions": 343,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-05-23T09:30:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "search-30",
+      "subject": "feat: handle edge case search-30",
+      "insertions": 184,
+      "deletions": 33,
+      "agent": false
+    },
+    {
+      "t": "2026-05-23T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "api-keys-28",
+      "via": "tag",
+      "ref": "v0.6.0"
+    },
+    {
+      "t": "2026-05-23T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-05-23T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-5",
+      "subject": "feat: draft issue-5",
+      "insertions": 630,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-05-24T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "notch"
+    },
+    {
+      "t": "2026-05-24T09:29:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "search-30",
+      "subject": "feat: extract helper search-30",
+      "insertions": 266,
+      "deletions": 108,
+      "agent": false
+    },
+    {
+      "t": "2026-05-24T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "notch",
+      "tool": "edit",
+      "n": 11
+    },
+    {
+      "t": "2026-05-24T11:54:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "search-30",
+      "subject": "chore: tidy search-30",
+      "insertions": 362,
+      "deletions": 87,
+      "agent": false
+    },
+    {
+      "t": "2026-05-24T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-5",
+      "via": "publish"
+    },
+    {
+      "t": "2026-05-24T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#api-keys-28@20594"
+    },
+    {
+      "t": "2026-05-25T16:00:00.000Z",
+      "kind": "ship",
+      "project": "notch",
+      "branch": "search-30",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-25T17:00:00.000Z",
+      "kind": "ci",
+      "project": "notch",
+      "ok": true
+    },
+    {
+      "t": "2026-05-25T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-5@20595"
+    },
+    {
+      "t": "2026-05-26T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "notch",
+      "cropId": "notch#search-30@20596"
+    },
+    {
+      "t": "2026-05-27T09:22:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "feat: extract helper webhooks-34",
+      "insertions": 285,
+      "deletions": 27,
+      "agent": true
+    },
+    {
+      "t": "2026-05-27T11:40:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "chore: extract helper webhooks-34",
+      "insertions": 316,
+      "deletions": 113,
+      "agent": true
+    },
+    {
+      "t": "2026-05-27T21:00:00.000Z",
+      "kind": "shop.buy",
+      "item": "well"
+    },
+    {
+      "t": "2026-05-28T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-05-28T09:06:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "fix: cover webhooks-34",
+      "insertions": 295,
+      "deletions": 94,
+      "agent": true
+    },
+    {
+      "t": "2026-05-28T09:10:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "dark-mode-35",
+      "subject": "feat: extract helper dark-mode-35",
+      "insertions": 386,
+      "deletions": 48,
+      "agent": true
+    },
+    {
+      "t": "2026-05-28T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 27
+    },
+    {
+      "t": "2026-05-28T11:33:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "feat: handle edge case webhooks-34",
+      "insertions": 105,
+      "deletions": 46,
+      "agent": false
+    },
+    {
+      "t": "2026-05-28T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-05-28T13:05:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "feat: handle edge case webhooks-34",
+      "insertions": 408,
+      "deletions": 64,
+      "agent": true
+    },
+    {
+      "t": "2026-05-29T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-05-29T09:09:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "fix: handle edge case webhooks-34",
+      "insertions": 392,
+      "deletions": 66,
+      "agent": false
+    },
+    {
+      "t": "2026-05-29T09:25:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "dark-mode-35",
+      "subject": "refactor: handle edge case dark-mode-35",
+      "insertions": 109,
+      "deletions": 28,
+      "agent": true
+    },
+    {
+      "t": "2026-05-29T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 16
+    },
+    {
+      "t": "2026-05-29T11:27:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "feat: handle edge case webhooks-34",
+      "insertions": 49,
+      "deletions": 80,
+      "agent": true
+    },
+    {
+      "t": "2026-05-29T11:36:00.000Z",
+      "kind": "commit",
+      "project": "notch",
+      "branch": "dark-mode-35",
+      "subject": "chore: tidy dark-mode-35",
+      "insertions": 85,
+      "deletions": 49,
+      "agent": true
+    },
+    {
+      "t": "2026-05-29T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-6",
+      "subject": "feat: draft issue-6",
+      "insertions": 452,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-05-30T09:52:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "chore: extract helper webhooks-34",
+      "insertions": 400,
+      "deletions": 52,
+      "agent": false
+    },
+    {
+      "t": "2026-05-30T11:35:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "refactor: cover webhooks-34",
+      "insertions": 419,
+      "deletions": 98,
+      "agent": true
+    },
+    {
+      "t": "2026-05-30T13:41:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "subject": "chore: wire up webhooks-34",
+      "insertions": 56,
+      "deletions": 74,
+      "agent": true
+    },
+    {
+      "t": "2026-05-30T16:00:00.000Z",
+      "kind": "ship",
+      "project": "notch",
+      "branch": "dark-mode-35",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-30T17:00:00.000Z",
+      "kind": "ci",
+      "project": "notch",
+      "ok": true
+    },
+    {
+      "t": "2026-05-30T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-6",
+      "subject": "feat: draft issue-6",
+      "insertions": 601,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-05-30T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "notch",
+      "cropId": "notch#dark-mode-35@20601"
+    },
+    {
+      "t": "2026-05-31T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "webhooks-34",
+      "via": "merge"
+    },
+    {
+      "t": "2026-05-31T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-05-31T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-6",
+      "via": "publish"
+    },
+    {
+      "t": "2026-05-31T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#webhooks-34@20600"
+    },
+    {
+      "t": "2026-06-01T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-06-01T09:35:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "export-39",
+      "subject": "feat: cover export-39",
+      "insertions": 230,
+      "deletions": 30,
+      "agent": true
+    },
+    {
+      "t": "2026-06-01T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 26
+    },
+    {
+      "t": "2026-06-01T11:04:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "export-39",
+      "subject": "feat: tidy export-39",
+      "insertions": 150,
+      "deletions": 39,
+      "agent": true
+    },
+    {
+      "t": "2026-06-01T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-06-01T13:19:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "export-39",
+      "subject": "chore: extract helper export-39",
+      "insertions": 62,
+      "deletions": 33,
+      "agent": true
+    },
+    {
+      "t": "2026-06-01T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-6@20602"
+    },
+    {
+      "t": "2026-06-02T09:37:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "export-39",
+      "subject": "feat: cover export-39",
+      "insertions": 61,
+      "deletions": 5,
+      "agent": true
+    },
+    {
+      "t": "2026-06-02T11:58:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "export-39",
+      "subject": "refactor: tidy export-39",
+      "insertions": 283,
+      "deletions": 17,
+      "agent": true
+    },
+    {
+      "t": "2026-06-03T12:00:00.000Z",
+      "kind": "ci",
+      "project": "notch",
+      "ok": false
+    },
+    {
+      "t": "2026-06-03T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "export-39",
+      "via": "tag",
+      "ref": "v0.8.0"
+    },
+    {
+      "t": "2026-06-03T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-06-03T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#export-39@20605"
+    },
+    {
+      "t": "2026-06-04T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-06-05T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-7",
+      "subject": "feat: draft issue-7",
+      "insertions": 347,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-06-06T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-06-06T09:48:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-44",
+      "subject": "refactor: cover billing-44",
+      "insertions": 125,
+      "deletions": 3,
+      "agent": false
+    },
+    {
+      "t": "2026-06-06T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 33
+    },
+    {
+      "t": "2026-06-06T11:32:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-44",
+      "subject": "refactor: cover billing-44",
+      "insertions": 327,
+      "deletions": 27,
+      "agent": false
+    },
+    {
+      "t": "2026-06-06T13:39:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-44",
+      "subject": "chore: wire up billing-44",
+      "insertions": 224,
+      "deletions": 55,
+      "agent": false
+    },
+    {
+      "t": "2026-06-06T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-7",
+      "subject": "feat: draft issue-7",
+      "insertions": 310,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-06-07T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-06-07T09:29:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-44",
+      "subject": "refactor: handle edge case billing-44",
+      "insertions": 408,
+      "deletions": 93,
+      "agent": true
+    },
+    {
+      "t": "2026-06-07T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 17
+    },
+    {
+      "t": "2026-06-07T11:50:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-44",
+      "subject": "feat: extract helper billing-44",
+      "insertions": 227,
+      "deletions": 41,
+      "agent": true
+    },
+    {
+      "t": "2026-06-07T13:55:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-44",
+      "subject": "refactor: tidy billing-44",
+      "insertions": 158,
+      "deletions": 16,
+      "agent": true
+    },
+    {
+      "t": "2026-06-07T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-7",
+      "via": "publish"
+    },
+    {
+      "t": "2026-06-07T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-7@20609"
+    },
+    {
+      "t": "2026-06-08T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "billing-44",
+      "via": "merge"
+    },
+    {
+      "t": "2026-06-08T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-06-08T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#billing-44@20610"
+    },
+    {
+      "t": "2026-06-11T09:43:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-49",
+      "subject": "refactor: handle edge case settings-49",
+      "insertions": 46,
+      "deletions": 111,
+      "agent": false
+    },
+    {
+      "t": "2026-06-11T11:26:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-49",
+      "subject": "test: wire up settings-49",
+      "insertions": 22,
+      "deletions": 113,
+      "agent": true
+    },
+    {
+      "t": "2026-06-11T13:23:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-49",
+      "subject": "chore: extract helper settings-49",
+      "insertions": 230,
+      "deletions": 71,
+      "agent": true
+    },
+    {
+      "t": "2026-06-12T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-06-12T09:17:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-49",
+      "subject": "refactor: extract helper settings-49",
+      "insertions": 198,
+      "deletions": 47,
+      "agent": true
+    },
+    {
+      "t": "2026-06-12T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 5
+    },
+    {
+      "t": "2026-06-12T11:40:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-49",
+      "subject": "feat: cover settings-49",
+      "insertions": 81,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-06-12T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-06-12T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-8",
+      "subject": "feat: draft issue-8",
+      "insertions": 623,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-06-13T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-06-13T09:29:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-49",
+      "subject": "feat: tidy settings-49",
+      "insertions": 47,
+      "deletions": 65,
+      "agent": true
+    },
+    {
+      "t": "2026-06-13T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 7
+    },
+    {
+      "t": "2026-06-13T11:20:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-49",
+      "subject": "fix: cover settings-49",
+      "insertions": 40,
+      "deletions": 34,
+      "agent": true
+    },
+    {
+      "t": "2026-06-13T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-8",
+      "subject": "feat: draft issue-8",
+      "insertions": 427,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-06-14T13:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": false
+    },
+    {
+      "t": "2026-06-14T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "settings-49",
+      "via": "merge"
+    },
+    {
+      "t": "2026-06-14T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-06-14T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-8",
+      "via": "publish"
+    },
+    {
+      "t": "2026-06-15T09:40:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-53",
+      "subject": "feat: handle edge case billing-53",
+      "insertions": 208,
+      "deletions": 71,
+      "agent": true
+    },
+    {
+      "t": "2026-06-15T11:51:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-53",
+      "subject": "feat: cover billing-53",
+      "insertions": 406,
+      "deletions": 93,
+      "agent": true
+    },
+    {
+      "t": "2026-06-15T13:13:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-53",
+      "subject": "test: handle edge case billing-53",
+      "insertions": 253,
+      "deletions": 5,
+      "agent": true
+    },
+    {
+      "t": "2026-06-15T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#settings-49@20615"
+    },
+    {
+      "t": "2026-06-16T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-06-16T09:07:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-53",
+      "subject": "feat: extract helper billing-53",
+      "insertions": 169,
+      "deletions": 116,
+      "agent": true
+    },
+    {
+      "t": "2026-06-16T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 11
+    },
+    {
+      "t": "2026-06-16T11:58:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-53",
+      "subject": "test: extract helper billing-53",
+      "insertions": 203,
+      "deletions": 55,
+      "agent": true
+    },
+    {
+      "t": "2026-06-16T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": false
+    },
+    {
+      "t": "2026-06-16T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-8@20616"
+    },
+    {
+      "t": "2026-06-17T09:25:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-53",
+      "subject": "feat: wire up billing-53",
+      "insertions": 409,
+      "deletions": 49,
+      "agent": true
+    },
+    {
+      "t": "2026-06-17T11:15:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-53",
+      "subject": "feat: extract helper billing-53",
+      "insertions": 240,
+      "deletions": 97,
+      "agent": false
+    },
+    {
+      "t": "2026-06-18T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "billing-53",
+      "via": "merge"
+    },
+    {
+      "t": "2026-06-18T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-06-18T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#billing-53@20619"
+    },
+    {
+      "t": "2026-06-19T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-06-19T09:25:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "cache-57",
+      "subject": "fix: cover cache-57",
+      "insertions": 44,
+      "deletions": 84,
+      "agent": false
+    },
+    {
+      "t": "2026-06-19T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 10
+    },
+    {
+      "t": "2026-06-19T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-06-19T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-9",
+      "subject": "feat: draft issue-9",
+      "insertions": 689,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-06-20T09:18:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "cache-57",
+      "subject": "refactor: extract helper cache-57",
+      "insertions": 92,
+      "deletions": 34,
+      "agent": true
+    },
+    {
+      "t": "2026-06-20T11:46:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "cache-57",
+      "subject": "chore: tidy cache-57",
+      "insertions": 406,
+      "deletions": 46,
+      "agent": false
+    },
+    {
+      "t": "2026-06-20T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-9",
+      "subject": "feat: draft issue-9",
+      "insertions": 400,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-06-21T13:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": false
+    },
+    {
+      "t": "2026-06-21T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "cache-57",
+      "via": "merge"
+    },
+    {
+      "t": "2026-06-21T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-06-21T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-9",
+      "via": "publish"
+    },
+    {
+      "t": "2026-06-21T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#cache-57@20623"
+    },
+    {
+      "t": "2026-06-22T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-9@20623"
+    },
+    {
+      "t": "2026-06-23T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-06-24T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-06-24T09:07:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "refactor: tidy dark-mode-62",
+      "insertions": 94,
+      "deletions": 118,
+      "agent": false
+    },
+    {
+      "t": "2026-06-24T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 12
+    },
+    {
+      "t": "2026-06-24T11:43:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "refactor: handle edge case dark-mode-62",
+      "insertions": 113,
+      "deletions": 91,
+      "agent": true
+    },
+    {
+      "t": "2026-06-24T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-06-25T09:41:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "feat: wire up dark-mode-62",
+      "insertions": 394,
+      "deletions": 43,
+      "agent": true
+    },
+    {
+      "t": "2026-06-25T11:12:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "feat: cover dark-mode-62",
+      "insertions": 412,
+      "deletions": 61,
+      "agent": false
+    },
+    {
+      "t": "2026-06-25T13:18:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "fix: handle edge case dark-mode-62",
+      "insertions": 341,
+      "deletions": 90,
+      "agent": false
+    },
+    {
+      "t": "2026-06-26T09:41:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "fix: tidy dark-mode-62",
+      "insertions": 181,
+      "deletions": 97,
+      "agent": true
+    },
+    {
+      "t": "2026-06-26T11:03:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "feat: handle edge case dark-mode-62",
+      "insertions": 269,
+      "deletions": 9,
+      "agent": true
+    },
+    {
+      "t": "2026-06-26T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-10",
+      "subject": "feat: draft issue-10",
+      "insertions": 593,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-06-26T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-06-27T09:16:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "feat: wire up dark-mode-62",
+      "insertions": 68,
+      "deletions": 90,
+      "agent": true
+    },
+    {
+      "t": "2026-06-27T11:15:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "test: extract helper dark-mode-62",
+      "insertions": 344,
+      "deletions": 2,
+      "agent": false
+    },
+    {
+      "t": "2026-06-27T13:09:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "subject": "fix: wire up dark-mode-62",
+      "insertions": 259,
+      "deletions": 103,
+      "agent": true
+    },
+    {
+      "t": "2026-06-27T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-10",
+      "subject": "feat: draft issue-10",
+      "insertions": 344,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-06-27T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-06-28T13:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": false
+    },
+    {
+      "t": "2026-06-28T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "dark-mode-62",
+      "via": "merge"
+    },
+    {
+      "t": "2026-06-28T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-06-28T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-10",
+      "via": "publish"
+    },
+    {
+      "t": "2026-06-28T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#dark-mode-62@20628"
+    },
+    {
+      "t": "2026-06-29T09:37:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-67",
+      "subject": "feat: cover settings-67",
+      "insertions": 227,
+      "deletions": 22,
+      "agent": true
+    },
+    {
+      "t": "2026-06-29T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-10@20630"
+    },
+    {
+      "t": "2026-06-29T21:00:00.000Z",
+      "kind": "shop.buy",
+      "item": "barn"
+    },
+    {
+      "t": "2026-06-30T09:20:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-67",
+      "subject": "fix: cover settings-67",
+      "insertions": 152,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-06-30T11:22:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-67",
+      "subject": "test: extract helper settings-67",
+      "insertions": 348,
+      "deletions": 108,
+      "agent": false
+    },
+    {
+      "t": "2026-07-01T09:03:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-67",
+      "subject": "chore: cover settings-67",
+      "insertions": 200,
+      "deletions": 9,
+      "agent": false
+    },
+    {
+      "t": "2026-07-01T11:22:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-67",
+      "subject": "fix: handle edge case settings-67",
+      "insertions": 102,
+      "deletions": 51,
+      "agent": true
+    },
+    {
+      "t": "2026-07-01T13:18:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-67",
+      "subject": "refactor: handle edge case settings-67",
+      "insertions": 40,
+      "deletions": 87,
+      "agent": true
+    },
+    {
+      "t": "2026-07-02T09:26:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-67",
+      "subject": "feat: cover settings-67",
+      "insertions": 161,
+      "deletions": 118,
+      "agent": false
+    },
+    {
+      "t": "2026-07-03T09:39:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "digest-71",
+      "subject": "feat: tidy digest-71",
+      "insertions": 123,
+      "deletions": 58,
+      "agent": false
+    },
+    {
+      "t": "2026-07-03T11:20:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "digest-71",
+      "subject": "refactor: extract helper digest-71",
+      "insertions": 256,
+      "deletions": 102,
+      "agent": false
+    },
+    {
+      "t": "2026-07-03T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "settings-67",
+      "via": "merge"
+    },
+    {
+      "t": "2026-07-03T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-07-03T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-11",
+      "subject": "feat: draft issue-11",
+      "insertions": 404,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-07-04T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-07-04T09:21:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "digest-71",
+      "subject": "refactor: tidy digest-71",
+      "insertions": 48,
+      "deletions": 43,
+      "agent": false
+    },
+    {
+      "t": "2026-07-04T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 22
+    },
+    {
+      "t": "2026-07-04T11:24:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "digest-71",
+      "subject": "fix: wire up digest-71",
+      "insertions": 139,
+      "deletions": 43,
+      "agent": true
+    },
+    {
+      "t": "2026-07-04T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-04T13:36:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "digest-71",
+      "subject": "refactor: wire up digest-71",
+      "insertions": 128,
+      "deletions": 76,
+      "agent": true
+    },
+    {
+      "t": "2026-07-04T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-11",
+      "subject": "feat: draft issue-11",
+      "insertions": 484,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-07-04T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#settings-67@20633"
+    },
+    {
+      "t": "2026-07-05T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "digest-71",
+      "via": "merge"
+    },
+    {
+      "t": "2026-07-05T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-07-05T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-11",
+      "via": "publish"
+    },
+    {
+      "t": "2026-07-05T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#digest-71@20637"
+    },
+    {
+      "t": "2026-07-06T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-11@20637"
+    },
+    {
+      "t": "2026-07-07T09:49:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-75",
+      "subject": "feat: handle edge case billing-75",
+      "insertions": 28,
+      "deletions": 104,
+      "agent": false
+    },
+    {
+      "t": "2026-07-07T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-07T19:35:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: replay",
+      "insertions": 139,
+      "deletions": 68,
+      "agent": true
+    },
+    {
+      "t": "2026-07-07T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 16
+    },
+    {
+      "t": "2026-07-07T21:00:00.000Z",
+      "kind": "shop.buy",
+      "item": "hen"
+    },
+    {
+      "t": "2026-07-07T21:44:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: growth rules",
+      "insertions": 209,
+      "deletions": 14,
+      "agent": true
+    },
+    {
+      "t": "2026-07-07T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-08T09:33:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-75",
+      "subject": "fix: handle edge case billing-75",
+      "insertions": 359,
+      "deletions": 109,
+      "agent": false
+    },
+    {
+      "t": "2026-07-08T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-08T19:20:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: growth rules",
+      "insertions": 538,
+      "deletions": 79,
+      "agent": true
+    },
+    {
+      "t": "2026-07-08T19:25:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: replay",
+      "insertions": 211,
+      "deletions": 58,
+      "agent": true
+    },
+    {
+      "t": "2026-07-08T19:27:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: replay",
+      "insertions": 401,
+      "deletions": 5,
+      "agent": true
+    },
+    {
+      "t": "2026-07-08T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-07-08T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 42
+    },
+    {
+      "t": "2026-07-08T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-09T09:14:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-75",
+      "subject": "fix: handle edge case billing-75",
+      "insertions": 290,
+      "deletions": 15,
+      "agent": true
+    },
+    {
+      "t": "2026-07-09T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-09T20:15:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-cli",
+      "subject": "feat: tilemap",
+      "insertions": 292,
+      "deletions": 3,
+      "agent": true
+    },
+    {
+      "t": "2026-07-09T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 16
+    },
+    {
+      "t": "2026-07-09T21:43:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-cli",
+      "subject": "feat: replay",
+      "insertions": 223,
+      "deletions": 82,
+      "agent": true
+    },
+    {
+      "t": "2026-07-09T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-10T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-07-10T09:44:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "billing-75",
+      "subject": "chore: wire up billing-75",
+      "insertions": 409,
+      "deletions": 13,
+      "agent": true
+    },
+    {
+      "t": "2026-07-10T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 16
+    },
+    {
+      "t": "2026-07-10T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-10T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-10T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-12",
+      "subject": "feat: draft issue-12",
+      "insertions": 329,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-07-10T20:04:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: replay",
+      "insertions": 235,
+      "deletions": 69,
+      "agent": true
+    },
+    {
+      "t": "2026-07-10T20:45:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: growth rules",
+      "insertions": 506,
+      "deletions": 57,
+      "agent": true
+    },
+    {
+      "t": "2026-07-10T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 49
+    },
+    {
+      "t": "2026-07-10T21:33:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: replay",
+      "insertions": 141,
+      "deletions": 38,
+      "agent": true
+    },
+    {
+      "t": "2026-07-10T21:40:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: scene",
+      "insertions": 513,
+      "deletions": 86,
+      "agent": true
+    },
+    {
+      "t": "2026-07-10T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-11T09:36:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-79",
+      "subject": "chore: wire up uploads-79",
+      "insertions": 165,
+      "deletions": 100,
+      "agent": true
+    },
+    {
+      "t": "2026-07-11T11:32:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-79",
+      "subject": "test: tidy uploads-79",
+      "insertions": 324,
+      "deletions": 27,
+      "agent": false
+    },
+    {
+      "t": "2026-07-11T13:17:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-79",
+      "subject": "chore: handle edge case uploads-79",
+      "insertions": 294,
+      "deletions": 86,
+      "agent": false
+    },
+    {
+      "t": "2026-07-11T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "billing-75",
+      "via": "tag",
+      "ref": "v0.5.0"
+    },
+    {
+      "t": "2026-07-11T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-07-11T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-11T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-12",
+      "subject": "feat: draft issue-12",
+      "insertions": 352,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-07-11T20:17:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-cli",
+      "subject": "feat: scene",
+      "insertions": 117,
+      "deletions": 83,
+      "agent": true
+    },
+    {
+      "t": "2026-07-11T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 31
+    },
+    {
+      "t": "2026-07-11T21:26:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-cli",
+      "subject": "feat: tilemap",
+      "insertions": 259,
+      "deletions": 3,
+      "agent": true
+    },
+    {
+      "t": "2026-07-11T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-12T09:51:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-79",
+      "subject": "chore: tidy uploads-79",
+      "insertions": 39,
+      "deletions": 112,
+      "agent": false
+    },
+    {
+      "t": "2026-07-12T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-12",
+      "via": "publish"
+    },
+    {
+      "t": "2026-07-13T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "uploads-79",
+      "via": "merge"
+    },
+    {
+      "t": "2026-07-13T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-07-13T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-13T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#billing-75@20641"
+    },
+    {
+      "t": "2026-07-13T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 43
+    },
+    {
+      "t": "2026-07-13T21:50:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: replay",
+      "insertions": 540,
+      "deletions": 52,
+      "agent": true
+    },
+    {
+      "t": "2026-07-13T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-14T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-14T19:38:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-cli",
+      "subject": "feat: tilemap",
+      "insertions": 107,
+      "deletions": 80,
+      "agent": true
+    },
+    {
+      "t": "2026-07-14T19:44:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-cli",
+      "subject": "feat: scene",
+      "insertions": 512,
+      "deletions": 48,
+      "agent": true
+    },
+    {
+      "t": "2026-07-14T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-12@20644"
+    },
+    {
+      "t": "2026-07-14T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 35
+    },
+    {
+      "t": "2026-07-14T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-15T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-07-15T09:06:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-83",
+      "subject": "chore: tidy settings-83",
+      "insertions": 192,
+      "deletions": 65,
+      "agent": true
+    },
+    {
+      "t": "2026-07-15T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 32
+    },
+    {
+      "t": "2026-07-15T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-15T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#uploads-79@20645"
+    },
+    {
+      "t": "2026-07-16T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-07-16T09:47:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-83",
+      "subject": "chore: tidy settings-83",
+      "insertions": 24,
+      "deletions": 47,
+      "agent": true
+    },
+    {
+      "t": "2026-07-16T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 31
+    },
+    {
+      "t": "2026-07-16T11:01:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-83",
+      "subject": "refactor: tidy settings-83",
+      "insertions": 323,
+      "deletions": 53,
+      "agent": true
+    },
+    {
+      "t": "2026-07-16T12:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "test",
+      "ok": false
+    },
+    {
+      "t": "2026-07-16T13:28:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-83",
+      "subject": "refactor: tidy settings-83",
+      "insertions": 241,
+      "deletions": 33,
+      "agent": true
+    },
+    {
+      "t": "2026-07-16T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-16T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 15
+    },
+    {
+      "t": "2026-07-16T21:00:00.000Z",
+      "kind": "shop.buy",
+      "item": "sheep"
+    },
+    {
+      "t": "2026-07-16T21:02:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-cli",
+      "subject": "feat: tilemap",
+      "insertions": 401,
+      "deletions": 86,
+      "agent": true
+    },
+    {
+      "t": "2026-07-16T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-17T09:49:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-83",
+      "subject": "feat: tidy settings-83",
+      "insertions": 147,
+      "deletions": 95,
+      "agent": true
+    },
+    {
+      "t": "2026-07-17T11:58:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "settings-83",
+      "subject": "feat: cover settings-83",
+      "insertions": 260,
+      "deletions": 64,
+      "agent": false
+    },
+    {
+      "t": "2026-07-17T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-17T19:04:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: growth rules",
+      "insertions": 316,
+      "deletions": 85,
+      "agent": true
+    },
+    {
+      "t": "2026-07-17T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-13",
+      "subject": "feat: draft issue-13",
+      "insertions": 582,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-07-17T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-07-17T20:56:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: replay",
+      "insertions": 261,
+      "deletions": 97,
+      "agent": true
+    },
+    {
+      "t": "2026-07-17T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 34
+    },
+    {
+      "t": "2026-07-17T21:12:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: growth rules",
+      "insertions": 272,
+      "deletions": 32,
+      "agent": true
+    },
+    {
+      "t": "2026-07-17T21:21:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: growth rules",
+      "insertions": 123,
+      "deletions": 92,
+      "agent": true
+    },
+    {
+      "t": "2026-07-17T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-18T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "settings-83",
+      "via": "merge"
+    },
+    {
+      "t": "2026-07-18T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-07-18T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-18T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-13",
+      "subject": "feat: draft issue-13",
+      "insertions": 555,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-07-18T20:18:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: hooks",
+      "insertions": 132,
+      "deletions": 21,
+      "agent": true
+    },
+    {
+      "t": "2026-07-18T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#settings-83@20649"
+    },
+    {
+      "t": "2026-07-18T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 26
+    },
+    {
+      "t": "2026-07-18T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-19T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-13",
+      "via": "publish"
+    },
+    {
+      "t": "2026-07-19T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-13@20651"
+    },
+    {
+      "t": "2026-07-21T08:00:00.000Z",
+      "kind": "session.start",
+      "project": "vanta"
+    },
+    {
+      "t": "2026-07-21T09:54:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-89",
+      "subject": "chore: wire up dark-mode-89",
+      "insertions": 333,
+      "deletions": 91,
+      "agent": true
+    },
+    {
+      "t": "2026-07-21T11:00:00.000Z",
+      "kind": "session.tool",
+      "project": "vanta",
+      "tool": "edit",
+      "n": 10
+    },
+    {
+      "t": "2026-07-21T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-07-22T09:53:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "dark-mode-89",
+      "subject": "test: extract helper dark-mode-89",
+      "insertions": 307,
+      "deletions": 11,
+      "agent": true
+    },
+    {
+      "t": "2026-07-22T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-22T20:12:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-cli",
+      "subject": "feat: scene",
+      "insertions": 177,
+      "deletions": 73,
+      "agent": true
+    },
+    {
+      "t": "2026-07-22T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-07-22T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 48
+    },
+    {
+      "t": "2026-07-22T21:28:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-cli",
+      "subject": "feat: replay",
+      "insertions": 491,
+      "deletions": 55,
+      "agent": true
+    },
+    {
+      "t": "2026-07-22T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-23T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "dark-mode-89",
+      "via": "merge"
+    },
+    {
+      "t": "2026-07-23T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-07-23T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-23T19:52:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: scene",
+      "insertions": 232,
+      "deletions": 69,
+      "agent": true
+    },
+    {
+      "t": "2026-07-23T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#dark-mode-89@20655"
+    },
+    {
+      "t": "2026-07-23T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 13
+    },
+    {
+      "t": "2026-07-23T21:44:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: replay",
+      "insertions": 286,
+      "deletions": 74,
+      "agent": true
+    },
+    {
+      "t": "2026-07-23T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-24T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-14",
+      "subject": "feat: draft issue-14",
+      "insertions": 527,
+      "deletions": 20,
+      "agent": false
+    },
+    {
+      "t": "2026-07-25T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-25T19:57:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: growth rules",
+      "insertions": 235,
+      "deletions": 47,
+      "agent": true
+    },
+    {
+      "t": "2026-07-25T19:57:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: scene",
+      "insertions": 108,
+      "deletions": 1,
+      "agent": true
+    },
+    {
+      "t": "2026-07-25T20:00:00.000Z",
+      "kind": "commit",
+      "project": "newsletter",
+      "branch": "issue-14",
+      "subject": "feat: draft issue-14",
+      "insertions": 474,
+      "deletions": 20,
+      "agent": true
+    },
+    {
+      "t": "2026-07-25T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 15
+    },
+    {
+      "t": "2026-07-25T21:28:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: scene",
+      "insertions": 221,
+      "deletions": 92,
+      "agent": true
+    },
+    {
+      "t": "2026-07-25T21:52:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: tilemap",
+      "insertions": 184,
+      "deletions": 33,
+      "agent": true
+    },
+    {
+      "t": "2026-07-25T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-26T18:00:00.000Z",
+      "kind": "ship",
+      "project": "newsletter",
+      "branch": "issue-14",
+      "via": "publish"
+    },
+    {
+      "t": "2026-07-26T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-26T19:37:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: hooks",
+      "insertions": 527,
+      "deletions": 53,
+      "agent": true
+    },
+    {
+      "t": "2026-07-26T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "newsletter",
+      "cropId": "newsletter#issue-14@20658"
+    },
+    {
+      "t": "2026-07-26T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 15
+    },
+    {
+      "t": "2026-07-26T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-27T09:56:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-95",
+      "subject": "feat: handle edge case uploads-95",
+      "insertions": 93,
+      "deletions": 5,
+      "agent": true
+    },
+    {
+      "t": "2026-07-27T11:03:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-95",
+      "subject": "chore: wire up uploads-95",
+      "insertions": 191,
+      "deletions": 118,
+      "agent": false
+    },
+    {
+      "t": "2026-07-27T13:52:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-95",
+      "subject": "fix: extract helper uploads-95",
+      "insertions": 199,
+      "deletions": 113,
+      "agent": true
+    },
+    {
+      "t": "2026-07-27T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-27T20:38:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: replay",
+      "insertions": 428,
+      "deletions": 21,
+      "agent": true
+    },
+    {
+      "t": "2026-07-27T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 13
+    },
+    {
+      "t": "2026-07-27T21:35:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-render",
+      "subject": "feat: scene",
+      "insertions": 272,
+      "deletions": 1,
+      "agent": true
+    },
+    {
+      "t": "2026-07-27T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-28T09:01:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-95",
+      "subject": "refactor: cover uploads-95",
+      "insertions": 242,
+      "deletions": 99,
+      "agent": true
+    },
+    {
+      "t": "2026-07-28T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-28T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-07-28T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 16
+    },
+    {
+      "t": "2026-07-28T21:49:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: scene",
+      "insertions": 547,
+      "deletions": 28,
+      "agent": true
+    },
+    {
+      "t": "2026-07-28T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-29T09:21:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-95",
+      "subject": "feat: cover uploads-95",
+      "insertions": 85,
+      "deletions": 90,
+      "agent": true
+    },
+    {
+      "t": "2026-07-29T11:55:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-95",
+      "subject": "refactor: cover uploads-95",
+      "insertions": 76,
+      "deletions": 22,
+      "agent": true
+    },
+    {
+      "t": "2026-07-29T13:41:00.000Z",
+      "kind": "commit",
+      "project": "vanta",
+      "branch": "uploads-95",
+      "subject": "chore: tidy uploads-95",
+      "insertions": 317,
+      "deletions": 35,
+      "agent": true
+    },
+    {
+      "t": "2026-07-29T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-29T19:00:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-signals",
+      "subject": "feat: replay",
+      "insertions": 135,
+      "deletions": 9,
+      "agent": true
+    },
+    {
+      "t": "2026-07-29T19:40:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-signals",
+      "subject": "feat: tilemap",
+      "insertions": 145,
+      "deletions": 50,
+      "agent": true
+    },
+    {
+      "t": "2026-07-29T19:46:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-signals",
+      "subject": "feat: tilemap",
+      "insertions": 383,
+      "deletions": 94,
+      "agent": true
+    },
+    {
+      "t": "2026-07-29T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 25
+    },
+    {
+      "t": "2026-07-29T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-30T16:00:00.000Z",
+      "kind": "ship",
+      "project": "vanta",
+      "branch": "uploads-95",
+      "via": "merge"
+    },
+    {
+      "t": "2026-07-30T17:00:00.000Z",
+      "kind": "ci",
+      "project": "vanta",
+      "ok": true
+    },
+    {
+      "t": "2026-07-30T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-30T20:11:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-signals",
+      "subject": "feat: replay",
+      "insertions": 287,
+      "deletions": 62,
+      "agent": true
+    },
+    {
+      "t": "2026-07-30T20:12:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-signals",
+      "subject": "feat: tilemap",
+      "insertions": 483,
+      "deletions": 56,
+      "agent": true
+    },
+    {
+      "t": "2026-07-30T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 35
+    },
+    {
+      "t": "2026-07-30T21:26:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-signals",
+      "subject": "feat: replay",
+      "insertions": 197,
+      "deletions": 98,
+      "agent": true
+    },
+    {
+      "t": "2026-07-30T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-07-31T18:00:00.000Z",
+      "kind": "session.start",
+      "project": "code-garden"
+    },
+    {
+      "t": "2026-07-31T19:45:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: replay",
+      "insertions": 80,
+      "deletions": 12,
+      "agent": true
+    },
+    {
+      "t": "2026-07-31T20:30:00.000Z",
+      "kind": "weed.clear",
+      "project": "notch"
+    },
+    {
+      "t": "2026-07-31T20:34:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: hooks",
+      "insertions": 532,
+      "deletions": 84,
+      "agent": true
+    },
+    {
+      "t": "2026-07-31T20:37:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: tilemap",
+      "insertions": 157,
+      "deletions": 31,
+      "agent": true
+    },
+    {
+      "t": "2026-07-31T21:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "edit",
+      "n": 16
+    },
+    {
+      "t": "2026-07-31T21:15:00.000Z",
+      "kind": "commit",
+      "project": "code-garden",
+      "branch": "garden-sim",
+      "subject": "feat: scene",
+      "insertions": 436,
+      "deletions": 42,
+      "agent": true
+    },
+    {
+      "t": "2026-07-31T22:00:00.000Z",
+      "kind": "session.tool",
+      "project": "code-garden",
+      "tool": "test",
+      "ok": true
+    },
+    {
+      "t": "2026-08-01T20:30:00.000Z",
+      "kind": "harvest",
+      "project": "vanta",
+      "cropId": "vanta#uploads-95@20661"
+    }
+  ]
+}
